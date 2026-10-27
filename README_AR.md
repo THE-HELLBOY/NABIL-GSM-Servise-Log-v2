@@ -1,4 +1,4 @@
-# NABIL GSM — إعادة بناء نسخة Spark / Blogger
+# NABIL-GSM-Servise-Log-v2
 
 هذه النسخة تستعمل **Spark المجانية فقط**. لا تحتاج Cloud Functions أو CLI أو Node.js لإدارة التراخيص. تصميم القالب الأصلي محفوظ.
 
